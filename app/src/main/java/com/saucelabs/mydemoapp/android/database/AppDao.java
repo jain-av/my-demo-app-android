@@ -32,10 +32,10 @@ public interface AppDao {
     @Query("SELECT * FROM Product ORDER BY ID")
     List<ProductModel> getAllProducts();
 
-    @Query("SELECT * FROM Product ORDER BY price ASC")
+    @Query("SELECT * FROM Product ORDER BY price ASC, title ASC")
     List<ProductModel> getPersonsSortByAscPrice();
 
-    @Query("SELECT * FROM Product ORDER BY price DESC")
+    @Query("SELECT * FROM Product ORDER BY price DESC, title ASC")
     List<ProductModel> getPersonsSortByDescPrice();
 
     @Query("SELECT * FROM Product ORDER BY title ASC")
